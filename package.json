@@ -1,6 +1,7 @@
 {
   "name": "nag-sdk",
   "version": "0.1.0",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Typed TypeScript client for the NAG API: report proof, manage schedules, subscribe to nag events, register notification channels.",
   "type": "module",
   "main": "./dist/index.js",

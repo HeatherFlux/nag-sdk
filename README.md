@@ -3,7 +3,12 @@
 Typed TypeScript client for the [NAG](../ARCHITECTURE.md) HTTP API (v1). Zero runtime dependencies; uses the platform `fetch`
 (Node ≥ 20, browsers, Deno, Bun). Use it to build NAG into Home Assistant add-ons, websites, management tools, and AI tools.
 
-> **License: to be decided by the owner.** No license has been chosen yet.
+## License
+
+- **Code** (source, firmware, scripts, config) is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+- **Documentation and design files** (READMEs, ARCHITECTURE.md, SUMMARY.md, DECISIONS.md, diagrams, hardware/3D-printable designs) are licensed under [CC BY-NC-SA 4.0](LICENSE-docs).
+
+You may use, study, remix and share this for non-commercial purposes. Commercial use is not permitted: you may not sell it or build a commercial product from it. To ask about anything else, contact the repository owner.
 
 ```bash
 pnpm add nag-sdk     # once published; until then: pnpm build && pnpm pack
